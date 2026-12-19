@@ -1,0 +1,2 @@
+modelscope>=1.9.0
+requests>=2.28.0

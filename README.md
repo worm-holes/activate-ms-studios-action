@@ -34,7 +34,7 @@ jobs:
       - name: Activate all expired studios
         uses: worm-holes/activate-ms-studios-action@main
         with:
-          token: ${{ secrets.MODELSCOPE_TOKEN }}
+          token: ${{ secrets.MS_TOKEN }}
           targets: 'your-username;your-org-name'
 ```
 
@@ -44,7 +44,7 @@ jobs:
 
 1. 登录 [ModelScope](https://modelscope.cn)
 2. 进入 个人中心 -> 访问令牌（SDK Token）
-3. 复制 Token 并添加到仓库的 `Settings -> Secrets and variables -> Actions`，命名为 `MODELSCOPE_TOKEN`
+3. 复制 Token 并添加到仓库的 `Settings -> Secrets and variables -> Actions`，命名为 `MS_TOKEN`
 
 ## 工作原理
 

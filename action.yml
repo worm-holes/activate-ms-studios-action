@@ -1,37 +1,37 @@
-name: 'Activate ModelScope Studios'
-description: '激活 ModelScope(魔搭) 指定命名空间下所有休眠/过期的创空间'
-author: 'worm-holes'
+name: "Activate ModelScope Studios"
+description: "激活 ModelScope(魔搭) 指定命名空间下所有休眠/过期的创空间"
+author: "worm-holes"
 branding:
-  icon: 'zap'
-  color: 'blue'
+  icon: "zap"
+  color: "blue"
 
 inputs:
   token:
-    description: 'ModelScope SDK Token（魔搭个人中心 -> 访问令牌 中获取），建议存入仓库 Secrets'
+    description: "ModelScope SDK Token（魔搭个人中心 -> 访问令牌 中获取），建议存入仓库 Secrets"
     required: true
   targets:
     description: '要扫描的创空间命名空间列表（用户名或组织名），用分号分隔，例如 "userA;orgB"'
     required: true
   delay:
-    description: '每次请求之间的间隔秒数'
+    description: "每次请求之间的间隔秒数"
     required: false
-    default: '0.5'
+    default: "0.5"
   hold:
-    description: '轮询创空间状态的间隔秒数'
+    description: "轮询创空间状态的间隔秒数"
     required: false
-    default: '5'
+    default: "5"
   timeout:
-    description: '等待单个创空间变为 Running 的最大秒数，超时视为激活失败'
+    description: "等待单个创空间变为 Running 的最大秒数，超时视为激活失败"
     required: false
-    default: '300'
+    default: "300"
 
 runs:
-  using: 'composite'
+  using: "composite"
   steps:
     - name: Set up Python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
-        python-version: '3.11'
+        python-version: "3.11"
 
     - name: Install dependencies
       shell: bash

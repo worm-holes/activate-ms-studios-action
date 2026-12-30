@@ -100,6 +100,7 @@ class StudioActivator:
                 self._activate_studio(sleep, sleeps[sleep])
             except Exception as e:
                 errors.append(f"{sleep}: {e}")
+
             time.sleep(self.delay)
 
         for fail in fails:

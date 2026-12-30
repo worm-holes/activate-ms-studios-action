@@ -40,3 +40,9 @@ runs:
     - name: Activate studios
       shell: bash
       run: python "${{ github.action_path }}/activate.py"
+      env:
+        INPUT_TOKEN: ${{ inputs.token }}
+        INPUT_TARGETS: ${{ inputs.targets }}
+        INPUT_DELAY: ${{ inputs.delay }}
+        INPUT_HOLD: ${{ inputs.hold }}
+        INPUT_TIMEOUT: ${{ inputs.timeout }}

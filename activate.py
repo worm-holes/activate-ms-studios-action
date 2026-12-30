@@ -5,9 +5,10 @@ import json
 import requests
 from datetime import datetime
 from modelscope import HubApi
+from latest_chrome_ua import latest_chrome_ua
 
 ENDPOINT = "https://www.modelscope.cn"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+UA = latest_chrome_ua()
 REQUEST_TIMEOUT = 60
 
 
